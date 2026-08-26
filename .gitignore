@@ -1,0 +1,30 @@
+# Raw Kaggle competition data (not redistributable per competition rules)
+train.csv
+test.csv
+data_description.txt
+sample_submission.csv
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Kaggle credentials
+kaggle.json
+.kaggle/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
